@@ -1,0 +1,22 @@
+[package]
+name = "winterengine"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+wgpu = "24.0"
+winit = "0.30"
+glam = "0.29"
+bytemuck = { version = "1.21", features = ["derive"] }
+pollster = "0.4"
+image = { version = "0.25", default-features = false, features = ["png"] }
+ab_glyph = "0.2"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 2
+strip = "symbols"

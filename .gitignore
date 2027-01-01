@@ -1,0 +1,15 @@
+# Rust build artifacts
+/target/
+
+# Portable release bundles (rebuild using instructions in README.md)
+/dist/
+
+# Local runtime config and temporary atomic-write files
+settings.cfg
+*.tmp
+winter_save.bin
+
+# OS / Editor files
+.DS_Store
+*.swp
+*~
